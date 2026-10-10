@@ -1,0 +1,25 @@
+{
+  "posiciones": {
+    "torso_angulo_ideal": 90,
+    "torso_tolerancia": 10,
+
+    "ap_seogi": {
+      "descripcion": "Posición de pie",
+      "rodillas_angulo_ideal": 180,
+      "rodillas_tolerancia": 5
+    },
+    "ap_kubi": {
+      "descripcion": "Paso largo hacia adelante",
+      "rodilla_delantera_angulo_ideal": 110,
+      "rodilla_delantera_tolerancia": 10,
+      "pierna_trasera_angulo_ideal": 180,
+      "pierna_trasera_tolerancia": 5
+    },
+    "juchum_seogi": {
+      "descripcion": "Posición de jinete",
+      "rodillas_angulo_ideal": 120,
+      "rodillas_tolerancia": 15
+    }
+
+  }
+}
